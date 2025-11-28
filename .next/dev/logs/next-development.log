@@ -1,0 +1,25 @@
+[00:00:02.846] Server  WARN     ⚠ "Found lockfile missing swc dependencies," "patching..."
+[00:00:03.062] Server  ERROR    ⨯ Failed to patch lockfile, please try uninstalling and reinstalling next in this workspace
+[00:00:03.079] Server  ERROR   C:\Users\mtalh\Downloads\byte-battle-website\node_modules\next\dist\lib\helpers\get-registry.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:03.081] Server  ERROR   C:\Users\mtalh\Downloads\byte-battle-website\node_modules\next\dist\lib\patch-incorrect-lockfile.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:03.089] Server  ERROR   C:\Users\mtalh\Downloads\byte-battle-website\node_modules\next\dist\lib\helpers\get-registry.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:03.090] Server  ERROR   C:\Users\mtalh\Downloads\byte-battle-website\node_modules\next\dist\lib\patch-incorrect-lockfile.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:03.092] Server  ERROR   Error: Failed to get registry from "pnpm".
+[00:00:03.875] Server  LOG     
+[00:00:03.876] Server  LOG        We detected TypeScript in your project and reconfigured your tsconfig.json file for you.
+[00:00:03.877] Server  LOG        The following suggested values were added to your tsconfig.json. These values can be changed to fit your project's needs:
+
+[00:00:03.890] Server  LOG        	- include was updated to add '.next/dev/types/**/*.ts'
+[00:00:03.891] Server  LOG     
+[00:00:03.891] Server  LOG        The following mandatory changes were made to your tsconfig.json:
+
+[00:00:03.892] Server  LOG        	- jsx was set to react-jsx (next.js uses the React automatic runtime)
+[00:00:03.893] Server  LOG     
+[00:00:04.506] Server  LOG      ✓ Ready in 3.4s
+[00:00:38.094] Server  LOG      ○ Compiling / ...
+[00:00:45.620] Server  WARN     ⚠ metadataBase property in metadata export is not set for resolving social open graph or twitter images, using "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+[00:00:47.005] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:47.526] Browser WARN    Please ensure that the container has a non-static position, like 'relative', 'fixed', or 'absolute' to ensure scroll offset is calculated correctly.
+[00:00:48.182] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:48.182] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:00:48.182] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764310092263}
